@@ -1,0 +1,11 @@
+﻿seed,experiment,best_epoch,selection_metric,best_validation_emotion_uar_pct,evaluation_stage,sat_enabled,sat_mode,best_checkpoint_alpha,best_checkpoint_lambda,test_evaluations,results_json,source_batch
+13,C_gate,23,validation emotion UAR,70.40823211875843,development,False,decoupled,0.0,0.0,0,records/C_gate/seed13/results.json,original_three_seeds
+13,E_gate_SAT_noCB,30,validation emotion UAR,72.12550607287449,development,True,decoupled,0.01,1.0,0,records/E_gate_SAT_noCB/seed13/results.json,original_three_seeds
+42,C_gate,28,validation emotion UAR,70.93792172739542,development,False,decoupled,0.0,0.0,0,records/C_gate/seed42/results.json,original_three_seeds
+42,E_gate_SAT_noCB,25,validation emotion UAR,69.0519568151147,development,True,decoupled,0.007727272727272728,1.0,0,records/E_gate_SAT_noCB/seed42/results.json,original_three_seeds
+2026,C_gate,27,validation emotion UAR,69.51248313090417,development,False,decoupled,0.0,0.0,0,records/C_gate/seed2026/results.json,original_three_seeds
+2026,E_gate_SAT_noCB,24,validation emotion UAR,70.78947368421052,development,True,decoupled,0.007272727272727273,1.0,0,records/E_gate_SAT_noCB/seed2026/results.json,original_three_seeds
+7,C_gate,28,validation emotion UAR,70.9008097165992,development,False,decoupled,0.0,0.0,0,records/C_gate/seed7/results.json,additional_two_seeds
+7,E_gate_SAT_noCB,30,validation emotion UAR,69.19871794871794,development,True,decoupled,0.01,1.0,0,records/E_gate_SAT_noCB/seed7/results.json,additional_two_seeds
+2027,C_gate,26,validation emotion UAR,69.62044534412955,development,False,decoupled,0.0,0.0,0,records/C_gate/seed2027/results.json,additional_two_seeds
+2027,E_gate_SAT_noCB,22,validation emotion UAR,68.83434547908233,development,True,decoupled,0.006363636363636364,1.0,0,records/E_gate_SAT_noCB/seed2027/results.json,additional_two_seeds

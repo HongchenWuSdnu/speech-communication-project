@@ -1,0 +1,88 @@
+{
+  "schema": "ser-fixed-development-release-v1",
+  "experiment": "E_gate_SAT_noCB",
+  "effective_sat_enabled": true,
+  "model_components": {
+    "name": "E_gate_SAT_noCB",
+    "extra_transformer": true,
+    "hidden_mask": true,
+    "sat": true,
+    "fusion": "gate"
+  },
+  "args": {
+    "manifest": "data_splits/manifest.csv",
+    "features": null,
+    "wav_root": null,
+    "model_dir": null,
+    "out_dir": null,
+    "experiments": [
+      "E_gate_SAT_noCB"
+    ],
+    "seeds": [
+      13,
+      42,
+      2026,
+      7,
+      2027
+    ],
+    "epochs": 30,
+    "batch_size": 16,
+    "accum_steps": 2,
+    "workers": 4,
+    "threads": 4,
+    "device": "cuda",
+    "amp": false,
+    "lr_backbone": 1e-05,
+    "lr_heads": 0.0005,
+    "lr_warmup": 5,
+    "unfreeze_last_n": 2,
+    "extra_ffn": 2048,
+    "lstm_hidden": 64,
+    "lstm_layers": 2,
+    "sat_warmup": 8,
+    "sat_alpha_max": 0.01,
+    "sat_lambda_max": 1.0,
+    "sat_mode": "decoupled",
+    "development_only": true,
+    "max_seconds": 3.0,
+    "split_seed": 42,
+    "test_fraction": 0.2,
+    "validation_fraction": 0.15,
+    "test_history": "Outer split may have participated in model selection in legacy experiments; report as exploratory.",
+    "probe_split_seed": 777,
+    "probe_heads": [
+      "linear",
+      "mlp"
+    ],
+    "probe_seeds": [
+      101,
+      202,
+      303
+    ],
+    "probe_epochs": 100,
+    "probe_patience": 15,
+    "probe_lr": 0.001,
+    "skip_probe": false,
+    "check_only": false,
+    "sanity_only": false,
+    "synthetic_test_only": false
+  },
+  "selection_rule": "validation emotion UAR only; earliest epoch breaks ties",
+  "evaluation_scope": "SER validation; independent probe validation among SER training identities; no test scoring",
+  "derived_from": "records/E_gate_SAT_noCB/seed13/run_config.json",
+  "dataset_manifest_semantic_sha256": "b4044f7ca014cab1eb9e92687d845c00c57b3122468cc8f34ace8058b0ef902a",
+  "recorded_features_file_sha256": "bbcff32dab665b6ccee32497c8a58a3135d6d16427a430b6421e21c5aa870049",
+  "recorded_backbone_files_sha256": {
+    "config.json": "4937977e24d12d1bba70cdce8709c3c04807a8e4ae8ddac4229c48c436ae99ae",
+    "pytorch_model.bin": "3249fe98bfc62fcbc26067f724716a6ec49d12c4728a2af1df659013905dff21"
+  },
+  "sat_schedule": {
+    "mode": "decoupled",
+    "warmup_epochs": 8,
+    "speaker_head_start_epoch": 1,
+    "encoder_adversarial_start_epoch": 9,
+    "alpha_max": 0.01,
+    "effective_speaker_loss_weight": 1.0
+  },
+  "note": "Path-null fields are supplied by launch_validation.py. Nonzero recorded SAT arguments do not enable C_gate: EXPERIMENTS[C_gate].sat is False. Public configuration is derived; original run_config.json and model.json are unchanged."
+}

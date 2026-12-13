@@ -1,0 +1,11 @@
+# Versions observed in the real server run_config.json files.
+# Partial inventory, not a full pip freeze. Install the recorded PyTorch CUDA build
+# from a source that actually supplies it; this file does not declare an index URL.
+torch==2.14.1+cu126
+transformers==4.57.1
+numpy==2.2.6
+scipy==1.15.3
+scikit-learn==1.7.2
+librosa==0.11.0
+soundfile==0.13.1
+safetensors==0.8.0
